@@ -52,7 +52,6 @@ Software Engineer with 7+ years of experience, from embedded firmware to cloud a
 ## Projects
 
 - **[Structorizer](https://github.com/JanisHuser/Structorizer) — Free, online and open-source Structorizer (Nassi–Shneiderman diagram editor) (JavaScript, ★4)**
-- **[ZHAW-BSC-Informatik](https://github.com/JanisHuser/ZHAW-BSC-Informatik) — Study notes, formulas and reference material for the BSc in Computer Science at ZHAW (JavaScript, ★2)**
 - [Homeassistant.blueprints](https://github.com/JanisHuser/Homeassistant.blueprints) — My home assistant blueprints (OpenSCAD)
 - [IngredientTracker](https://github.com/JanisHuser/IngredientTracker) — Simple tool to track ingredients with their variants (HTML)
 - [CoffeeTracker](https://github.com/JanisHuser/CoffeeTracker) — Tracks some coffee beans (HTML)
