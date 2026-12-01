@@ -45,8 +45,8 @@ Software Engineer with 7+ years of experience, from embedded firmware to cloud a
 
 ## Education
 
-- **Bachelor of Science (BSc) in Computer Science**, ZHAW Zurich University of Applied Sciences, School of Engineering (09/2021 – 2025)
-- **Federal Vocational Baccalaureate (Berufsmaturität, BMS)**, TODO: school name (2019 – 2021)
+- **Bachelor of Science (BSc) in Computer Science**, ZHAW Zurich University of Applied Sciences, School of Engineering (09/2021 – 07/2025)
+- **Federal Vocational Baccalaureate (Berufsmaturität, BMS)**, BZWU, Wil SG (08/2019 – 07/2021)
 - **Electronics Technician EFZ (Swiss federal VET diploma)**, Cicor Group, Wil SG (apprenticeship) (08/2015 – 07/2019)
 
 ## Projects
@@ -59,14 +59,14 @@ Software Engineer with 7+ years of experience, from embedded firmware to cloud a
 
 ## Journey
 
+- 07/2025: Completed Bachelor of Science (BSc) in Computer Science
 - 05/2025 – Present: IT Business Solution Developer ERP at Läderach
-- 2025: Completed Bachelor of Science (BSc) in Computer Science
 - 04/2022 – 04/2025: Senior Software Engineer & Project Lead at Pro Engineers AG
-- 09/2021 – 2025: Bachelor of Science (BSc) in Computer Science, ZHAW Zurich University of Applied Sciences, School of Engineering
+- 09/2021 – 07/2025: Bachelor of Science (BSc) in Computer Science, ZHAW Zurich University of Applied Sciences, School of Engineering
 - 08/2021 – 01/2022: Embedded Software Engineer at Leica Geosystems (part of Hexagon)
-- 2021: Completed Federal Vocational Baccalaureate (Berufsmaturität, BMS)
+- 07/2021: Completed Federal Vocational Baccalaureate (Berufsmaturität, BMS)
+- 08/2019 – 07/2021: Federal Vocational Baccalaureate (Berufsmaturität, BMS), BZWU, Wil SG
 - 07/2019 – 06/2021: Embedded Software Developer at Cicor Group
-- 2019 – 2021: Federal Vocational Baccalaureate (Berufsmaturität, BMS), TODO: school name
 - 08/2015 – 07/2019: Electronics Technician EFZ (Swiss federal VET diploma), Cicor Group, Wil SG (apprenticeship)
 
 ## Skills
