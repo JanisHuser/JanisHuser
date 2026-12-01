@@ -1,0 +1,59 @@
+name: Build CV & website
+
+on:
+  push:
+    branches: [main]
+    paths: [cv.yaml, cv.typ, scripts/**, web/**, .github/workflows/cv.yml]
+  schedule:
+    - cron: "0 6 * * 1"   # every Monday: refresh projects from GitHub
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit generated cv.md / cv.pdf back to the repo
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - run: python scripts/build.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: typst-community/setup-typst@v4
+      - run: typst compile cv.typ site/cv.pdf && cp site/cv.pdf cv.pdf
+
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cv.md cv.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m "Regenerate CV [skip ci]"
+            git push
+          fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
