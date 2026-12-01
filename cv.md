@@ -80,7 +80,7 @@ Software Engineer with 7+ years of experience, from embedded firmware to cloud a
 ## Languages
 
 - German (Native)
-- English (Fluent)
+- English (B2)
 
 ## Interests
 
