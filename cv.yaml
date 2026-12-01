@@ -96,10 +96,8 @@ projects:
   featured:
     - repo: Structorizer
       description: Free, online and open-source Structorizer (Nassi–Shneiderman diagram editor)
-    - repo: ZHAW-BSC-Informatik
-      description: Study notes, formulas and reference material for the BSc in Computer Science at ZHAW
   # Never shown
-  exclude: [JanisHuser]
+  exclude: [JanisHuser, ZHAW-BSC-Informatik]
   # Manual projects that are not on GitHub
   extra: []
     # - name: TODO
