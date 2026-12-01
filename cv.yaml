@@ -1,0 +1,133 @@
+# Single source of truth for the CV.
+# Edit this file -> GitHub Action rebuilds cv.pdf, cv.md, llms.txt and the website.
+# Lines marked TODO are placeholders: fill them in or delete them.
+
+name: Janis Huser
+title: Software Engineer – ERP & Process Automation
+location: Glarus, Switzerland
+# Written for humans AND applicant tracking systems (ATS) / AI screeners:
+# plain wording, standard job titles, technologies spelled out, action verbs.
+summary: >-
+  Software Engineer with 7+ years of experience, from embedded firmware to
+  cloud and ERP systems. I automate and streamline business processes, design
+  clean software architectures and build the CI/CD to ship them reliably.
+
+contact:
+  # email: you@example.com        # TODO: uncomment and add if you want it public
+  github: JanisHuser
+  linkedin: janis-huser
+  # website: https://janishuser.github.io
+
+experience:
+  - role: IT Business Solution Developer ERP
+    company: Läderach
+    location: Switzerland (hybrid)
+    start: "05/2025"
+    end: Present
+    highlights:
+      - Design and implement Comarch ERP workflows that automate and streamline business processes
+      - Build a test automation platform for autonomous testing of business software
+      - Develop with Microsoft SQL Server (T-SQL) and object-oriented programming (OOP)
+
+  - role: Senior Software Engineer & Project Lead
+    company: Pro Engineers AG
+    location: Glarus, Switzerland
+    start: "04/2022"
+    end: "04/2025"
+    highlights:
+      - Led software projects for the digital transformation of the construction industry, from requirements to delivery
+      - Defined the software architecture of individual applications and complete systems, following simple-design principles
+      - Developed cloud applications on Microsoft Azure and Amazon Web Services (AWS), including user tracking and analytics
+      - Built Windows desktop applications in C# / .NET (WPF) and CAD plugins in C++ and Python
+      - Set up the CI/CD environment from scratch, including automated Windows code signing
+      - Advised clients and stakeholders as a software consultant
+
+  - role: Embedded Software Engineer
+    company: Leica Geosystems (part of Hexagon)
+    location: Heerbrugg, Switzerland
+    start: "08/2021"
+    end: "01/2022"
+    highlights:
+      - Developed microcontroller (MCU) firmware in modern C++20 on Zephyr RTOS
+      - Wrote automated tests in C# with xUnit
+      - Worked in an agile Scrum team using Jira and GitHub Enterprise
+
+  - role: Embedded Software Developer
+    company: Cicor Group
+    location: St. Gallen, Switzerland
+    start: "07/2019"
+    end: "06/2021"
+    highlights:
+      - Co-developed an embedded Linux medical device with image processing (NXP i.MX6, Yocto, OpenCV, Bluetooth, C/C++17)
+      - Ensured quality with unit tests (Google Test), production tests and standards-compliant documentation in Polarion
+      - Built a component search system with light guidance end to end (ESP8266 firmware, Qt/C++, Angular web UI, PHP/MySQL REST API)
+      - Owned several production software projects, integrating test systems and building control software for measurement systems
+
+education:
+  - degree: Bachelor of Science (BSc) in Computer Science
+    short: BSc Computer Science
+    branch: zhaw                   # branch name in the website's git-graph journey
+    school: ZHAW Zurich University of Applied Sciences, School of Engineering
+    start: "09/2021"
+    end: "2025"
+  - degree: Federal Vocational Baccalaureate (Berufsmaturität, BMS)
+    short: Berufsmaturität (BMS)
+    branch: bms
+    school: "TODO: school name"
+    start: "2019"                  # TODO: check (you said two years before ZHAW)
+    end: "2021"
+  - degree: Electronics Technician EFZ (Swiss federal VET diploma)
+    short: Apprenticeship · Electronics Technician EFZ
+    school: Cicor Group, Wil SG (apprenticeship)
+    start: "08/2015"
+    end: "07/2019"
+
+# Extra milestones for the "Journey" timeline on the website (optional).
+# Jobs and education above are added to the timeline automatically.
+milestones: []
+  # - year: "TODO"
+  #   text: Built my first CNC machine
+
+# Projects are pulled automatically from your public GitHub repos
+# (non-fork, not archived, with a description). Control it here:
+projects:
+  github_user: JanisHuser
+  # Shown first, also in the PDF. Optional `description` overrides GitHub's.
+  featured:
+    - repo: Structorizer
+      description: Free, online and open-source Structorizer (Nassi–Shneiderman diagram editor)
+    - repo: ZHAW-BSC-Informatik
+      description: Study notes, formulas and reference material for the BSc in Computer Science at ZHAW
+  # Never shown
+  exclude: [JanisHuser]
+  # Manual projects that are not on GitHub
+  extra: []
+    # - name: TODO
+    #   url: https://...
+    #   description: TODO
+
+skills:
+  - category: Digital transformation
+    items: [Business process automation, Workflow automation, ERP development (Comarch ERP), System integration, Legacy modernisation]
+  - category: Programming languages
+    items: [C#, .NET, C++, C, Python, TypeScript, JavaScript, SQL (T-SQL, MySQL), PHP]
+  - category: Cloud & DevOps
+    items: [Microsoft Azure, Amazon Web Services (AWS), CI/CD, Code signing, Git, GitHub Enterprise]
+  - category: Architecture & quality
+    items: [Software architecture, System design, Clean architecture, Object-oriented programming (OOP), Test automation, Unit testing (xUnit, Google Test)]
+  - category: Embedded & frameworks
+    items: [Embedded Linux (Yocto), Zephyr RTOS, Microcontroller firmware, Qt, WPF, Angular, OpenCV]
+  - category: Ways of working
+    items: [Project leadership, Software consulting, Agile / Scrum, Jira]
+
+languages:
+  - name: German
+    level: Native                  # TODO: check
+  - name: English
+    level: Fluent                  # TODO: check
+
+interests:
+  - Automation & process improvement
+  - Automotive tech (VCDS, diagnostics, retrofits)
+  - Software architecture & system design
+  - Embedded systems & low-level programming
