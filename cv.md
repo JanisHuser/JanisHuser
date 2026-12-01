@@ -47,7 +47,7 @@ Software Engineer with 7+ years of experience, from embedded firmware to cloud a
 
 - **Bachelor of Science (BSc) in Computer Science**, ZHAW Zurich University of Applied Sciences, School of Engineering (09/2021 – 07/2025)
 - **Federal Vocational Baccalaureate (Berufsmaturität, BMS)**, BZWU, Wil SG (08/2019 – 07/2021)
-- **Electronics Technician EFZ (Swiss federal VET diploma)**, Cicor Group, Wil SG (apprenticeship) (08/2015 – 07/2019)
+- **Electronics Technician EFZ (Swiss federal VET diploma)**, GBS St. Gallen (vocational school), apprenticeship at Cicor Group, Wil SG (08/2015 – 07/2019)
 
 ## Projects
 
@@ -66,7 +66,7 @@ Software Engineer with 7+ years of experience, from embedded firmware to cloud a
 - 07/2021: Completed Federal Vocational Baccalaureate (Berufsmaturität, BMS)
 - 08/2019 – 07/2021: Federal Vocational Baccalaureate (Berufsmaturität, BMS), BZWU, Wil SG
 - 07/2019 – 06/2021: Embedded Software Developer at Cicor Group
-- 08/2015 – 07/2019: Electronics Technician EFZ (Swiss federal VET diploma), Cicor Group, Wil SG (apprenticeship)
+- 08/2015 – 07/2019: Electronics Technician EFZ (Swiss federal VET diploma), GBS St. Gallen (vocational school), apprenticeship at Cicor Group, Wil SG
 
 ## Skills
 
