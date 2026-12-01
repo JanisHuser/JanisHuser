@@ -126,7 +126,9 @@ def build_timeline(cv):
         rows.append({"when": str(m["year"]), "title": m["text"], "kind": "milestone",
                      "label": m["text"], "sub": "Milestone",
                      "start": parse_date(m["year"]), "end": None})
-    rows.sort(key=lambda r: r["start"] if r["start"] is not None else 9999, reverse=True)
+    # newest first; ongoing jobs (no end date) always on top, so HEAD is the first row
+    rows.sort(key=lambda r: (r["kind"] == "work" and r["end"] is None,
+                             r["start"] if r["start"] is not None else 9999), reverse=True)
     # the oldest entry is the root commit on main (e.g. the apprenticeship): no branch, no merge
     root = [r for r in rows if r["kind"] != "merge"][-1]
     rows = [r for r in rows if not (r["kind"] == "merge" and r["merges"] == root.get("branch"))]
