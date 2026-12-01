@@ -165,7 +165,10 @@ def build_timeline(cv):
             elif merge < i < node:
                 branch_segs.append([lane, "pass"])
         r["graph"] = {"lanes": lanes, "first": i == 0, "last": i == n - 1, "branches": branch_segs}
-        r["head"] = i == 0
+        r["head"] = False
+    # HEAD marks the current job (no end date), or the newest entry if there is none
+    current = [r for r in rows if r["kind"] == "work" and r["end"] is None]
+    (current or rows)[0]["head"] = True
     return rows
 
 
