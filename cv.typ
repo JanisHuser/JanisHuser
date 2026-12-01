@@ -85,7 +85,7 @@
 
 #if "interests" in cv [
   #section("Interests")
-  #cv.interests.join("  ·  ")
+  #list(..cv.interests)
 ]
 
 #if cv.projects.featured.len() > 0 [
