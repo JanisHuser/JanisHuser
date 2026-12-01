@@ -69,13 +69,13 @@ education:
     branch: zhaw                   # branch name in the website's git-graph journey
     school: ZHAW Zurich University of Applied Sciences, School of Engineering
     start: "09/2021"
-    end: "2025"
+    end: "07/2025"
   - degree: Federal Vocational Baccalaureate (Berufsmaturität, BMS)
     short: Berufsmaturität (BMS)
     branch: bms
-    school: "TODO: school name"
-    start: "2019"                  # TODO: check (you said two years before ZHAW)
-    end: "2021"
+    school: BZWU, Wil SG
+    start: "08/2019"
+    end: "07/2021"
   - degree: Electronics Technician EFZ (Swiss federal VET diploma)
     short: Apprenticeship · Electronics Technician EFZ
     school: Cicor Group, Wil SG (apprenticeship)
