@@ -120,9 +120,9 @@ skills:
 
 languages:
   - name: German
-    level: Native                  # TODO: check
+    level: Native
   - name: English
-    level: Fluent                  # TODO: check
+    level: B2
 
 interests:
   - Automation & process improvement
