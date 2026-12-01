@@ -70,18 +70,6 @@
   v(0.4em)
 }
 
-#if cv.projects.featured.len() > 0 [
-  #section("Projects")
-  #for p in cv.projects.featured {
-    grid(
-      columns: (1fr, auto),
-      text(weight: "bold", link(p.url, p.name)) + if p.description != "" [ — #p.description ],
-      align(right, text(fill: luma(90), if p.language != none { p.language } else { "" })),
-    )
-    v(0.2em)
-  }
-]
-
 #section("Skills")
 #grid(
   columns: (auto, 1fr),
@@ -98,4 +86,16 @@
 #if "interests" in cv [
   #section("Interests")
   #cv.interests.join("  ·  ")
+]
+
+#if cv.projects.featured.len() > 0 [
+  #section("Projects")
+  #for p in cv.projects.featured {
+    grid(
+      columns: (1fr, auto),
+      text(weight: "bold", link(p.url, p.name)) + if p.description != "" [ — #p.description ],
+      align(right, text(fill: luma(90), if p.language != none { p.language } else { "" })),
+    )
+    v(0.2em)
+  }
 ]
