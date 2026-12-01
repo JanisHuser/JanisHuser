@@ -88,3 +88,4 @@ Software Engineer with 7+ years of experience, from embedded firmware to cloud a
 - Automotive tech (VCDS, diagnostics, retrofits)
 - Software architecture & system design
 - Embedded systems & low-level programming
+- Cooking & baking
