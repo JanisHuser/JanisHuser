@@ -58,8 +58,8 @@ Software Engineer with 7+ years of experience, from embedded firmware to cloud a
 
 ## Journey
 
-- 07/2025: Completed Bachelor of Science (BSc) in Computer Science
 - 05/2025 – Present: IT Business Solution Developer ERP at Läderach
+- 07/2025: Completed Bachelor of Science (BSc) in Computer Science
 - 04/2022 – 04/2025: Senior Software Engineer & Project Lead at Pro Engineers AG
 - 09/2021 – 07/2025: Bachelor of Science (BSc) in Computer Science, ZHAW Zurich University of Applied Sciences, School of Engineering
 - 08/2021 – 01/2022: Embedded Software Engineer at Leica Geosystems (part of Hexagon)
